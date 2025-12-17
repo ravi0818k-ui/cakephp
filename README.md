@@ -12,7 +12,7 @@ Project structure
 4.	Creating View
             View->users-> login.ctp
             View->users-> signup.ctp
-            View->users-> .ctp
+            View->users-> dashboard.ctp
 5.	Creating css
             Webroot->css->Auth.css
             Webroot->css->cake-generic.css
